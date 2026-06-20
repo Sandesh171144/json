@@ -1,0 +1,1 @@
+student = {'name' : 'Ram', 'age':22, 'city':'Kathmandu','skill' : ['Python','Sql']}
